@@ -8,6 +8,7 @@ E-Mail Address: perumames@gmail.com
 ## Timeline
 1. Took first year of Computer Science at Dutch TU
 2. Moved to Data Science & Artificial Intelligence
+3. Finished first year of DS&AI
 - Currently finishing second year of DSAI
 
 ## Learning
