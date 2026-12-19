@@ -3,7 +3,7 @@ Hello.
 Welcome to my profile
 ---------------------
 ## Contact
-E-Mail Address: slimness_glaucoma458@simplelogin.com
+E-Mail Address: perumames@gmail.com
 
 ## Timeline
 1. Took first year of Computer Science at Dutch TU
