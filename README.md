@@ -12,7 +12,6 @@ E-Mail Address: slimness_glaucoma458@simplelogin.com
 
 ## Learning
 - LibGDX
-- Concurrent Programming
 - Python
 
 ## Languages
@@ -21,7 +20,8 @@ E-Mail Address: slimness_glaucoma458@simplelogin.com
 
 ## Working On
 **Java-Vector-Nexus** : Visual Novel development kit and UI\
-**COMFRIC** *working title* : Modular Wargame RPG
+**COMFRIC** *working title* : Modular Wargame RPG\
+**Eva** : Raspberry Pi Zero 2 AI voice synth
 
 <!--
 **perumames/perumames** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
