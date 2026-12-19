@@ -22,7 +22,7 @@ E-Mail Address: perumames@gmail.com
 ## Working On
 **Java-Vector-Nexus** : Visual Novel development kit and UI\
 **COMFRIC** *working title* : Modular Wargame RPG\
-**Eva** : Raspberry Pi Zero 2 AI voice synth
+**Eva** : Raspberry Pi Zero 2 AI singing voice synth
 
 <!--
 **perumames/perumames** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
